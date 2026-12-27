@@ -67,9 +67,7 @@ plt.show()
 
 **Output:**
 
-```text
-(Only graphs are shown, no text output.)
-```
+![SAT experiment 3 graph](images/SAT-3-1.png)
 
 ## Experiment 4: Bayes' Theorem
 
@@ -154,9 +152,11 @@ plt.show()
 **Output:**
 
 ```text
-Mean: 68.01
-Standard Deviation: 15.87
+Mean: 68.25
+Standard Deviation: 16.38
 ```
+
+![SAT experiment 7 graph](images/SAT-7-1.png)
 
 ## Experiment 8: Hypothesis Testing
 
@@ -205,6 +205,8 @@ plt.show()
 Intercept (b0): 1.6 
 Slope (b1): 0.8285714285714285
 ```
+
+![SAT experiment 9 graph](images/SAT-9-1.png)
 
 ## Experiment 10: Chi-Square Test
 

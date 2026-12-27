@@ -55,9 +55,13 @@ for kind, x, y, title, c in plots:
 
 **Output:**
 
-```text
-(Only graphs are shown, no text output.)
-```
+![PMA experiment 2 graph](images/PMA-2-1.png)
+
+![PMA experiment 2 graph](images/PMA-2-2.png)
+
+![PMA experiment 2 graph](images/PMA-2-3.png)
+
+![PMA experiment 2 graph](images/PMA-2-4.png)
 
 ## Experiment 3: Chi-Square and ANOVA Test
 
@@ -189,6 +193,8 @@ plt.show()
 5   Month_JAN       13    False
 ```
 
+![PMA experiment 5 graph](images/PMA-5-1.png)
+
 ## Experiment 6: Decision Tree
 
 ```python
@@ -213,6 +219,8 @@ plt.show()
 ```text
 Model Accuracy: 100.00%
 ```
+
+![PMA experiment 6 graph](images/PMA-6-1.png)
 
 ## Experiment 7: K-Nearest Neighbor
 
@@ -258,6 +266,8 @@ Classification Report:
    macro avg       1.00      1.00      1.00        30
 weighted avg       1.00      1.00      1.00        30
 ```
+
+![PMA experiment 7 graph](images/PMA-7-1.png)
 
 ## Experiment 8: Naive Bayes
 
@@ -320,6 +330,8 @@ Mean Squared Error: 0.60
 R2 Score: 0.82
 ```
 
+![PMA experiment 9 graph](images/PMA-9-1.png)
+
 ## Experiment 10: Multivariate Linear Regression
 
 ```python
@@ -348,6 +360,8 @@ plt.show()
 Mean Squared Error (MSE): 0.05
 R-squared (Coefficient of Determination): 0.93
 ```
+
+![PMA experiment 10 graph](images/PMA-10-1.png)
 
 ## Experiment 11: Distributed Decision Trees
 
